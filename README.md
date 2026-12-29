@@ -7,6 +7,8 @@ Não cria tabelas: tudo é calculado a partir dos chamados e artigos que já exi
 
 ## Instalação
 
+> **Baixou o ZIP?** Ele cria a pasta `ticketxp-main`. Renomeie para `ticketxp`, senão o GLPI não reconhece o plugin.
+
 1. Copie esta pasta para `plugins/ticketxp` (ou `marketplace/ticketxp`) do GLPI. O nome precisa ser `ticketxp`.
 2. Ajuste `inc/config.php`, principalmente `VXP_SINCE`.
 3. Em **Configurar > Plug-ins**, instale e ative o **Ticket XP**.
