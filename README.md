@@ -5,6 +5,10 @@ sobem de level, desbloqueiam medalhas e veem frases animadas quando resolvem vá
 
 Não cria tabelas: tudo é calculado a partir dos chamados e artigos que já existem.
 
+![Demonstração do Ticket XP: XP, level up, frases animadas, medalhas e ranking](docs/demo.gif)
+
+[Ver o vídeo completo (MP4)](docs/demo.mp4). Os dados são fictícios; o plugin atual tem também as medalhas O Escriba e Tiro Certeiro.
+
 ## Instalação
 
 > **Baixou o ZIP?** Ele cria a pasta `ticketxp-main`. Renomeie para `ticketxp`, senão o GLPI não reconhece o plugin.
